@@ -6,6 +6,7 @@ public class Main {
         newS.push(5);
         newS.push(6);
         newS.push(3);
+        newS.push(4);
         System.out.println(newS.min());
         System.out.println(newS.pop());
         System.out.println(newS.min());

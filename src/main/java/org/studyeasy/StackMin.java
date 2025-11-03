@@ -24,6 +24,7 @@ public class StackMin {
         top=new Node(value,top);
     }
 
+
     public int pop(){
         min=min.next;
         int result= top.value;
